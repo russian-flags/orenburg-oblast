@@ -9,18 +9,18 @@
       "city": "Абдулино",
       "status": "svg",
       "path": "assets/abdulino/index.svg",
-      "referenceMunicipality": "Флаг городского поселения город Абдулино Абдулинского района",
-      "note": "",
+      "referenceMunicipality": "Флаг Абдулинского городского округа",
+      "note": "Основное изображение относится к муниципальному образованию. В alternative.svg сохранён прежний вариант из статьи о городе.",
       "reference": {
-        "fileTitle": "Flag_of_Abdulino_(Orenburg_oblast).png",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Abdulino_(Orenburg_oblast).png",
+        "fileTitle": "Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png",
         "mediaType": "image/png"
       },
       "source": {
-        "fileTitle": "Flag_of_Abdulino_(Orenburg_oblast).png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Flag_of_Abdulino_(Orenburg_oblast).png",
-        "originalSha256": "c37c2bd00149b41be15686d9bc1c078b96cb1ab9efa3d5dd205c6e57a5505e33",
-        "localSha256": "f2d3170623e2e3cd7fe3931687bc07a49e5cc8398420211c529fb6edf7c06064",
+        "fileTitle": "Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png",
+        "originalSha256": "4285bf1f7d5bab90e4993f7fb9eecb50756823777fcd69423b9b96bb7e265180",
+        "localSha256": "40184c21d5de84838066ea271832c80c5772f30d1038d7df6930eba3101e872c",
         "transformations": [
           "ImageGen reference",
           "PNG",
@@ -35,8 +35,31 @@
         "https://www.vexillographia.ru/russia/subjects/orenburg.htm"
       ],
       "files": {
-        "imagegen.png": "7daa7532a3b99259a08768a8b170712dbfd1c56bc47660618db4426e09ac6758",
-        "index.svg": "f2d3170623e2e3cd7fe3931687bc07a49e5cc8398420211c529fb6edf7c06064"
+        "alternative.imagegen.png": "7daa7532a3b99259a08768a8b170712dbfd1c56bc47660618db4426e09ac6758",
+        "alternative.svg": "f2d3170623e2e3cd7fe3931687bc07a49e5cc8398420211c529fb6edf7c06064",
+        "imagegen.png": "6944a688b4d9bea1d512f3bec9d8fcc2c7235c2d363d9072b7d900ef006a8acf",
+        "index.svg": "40184c21d5de84838066ea271832c80c5772f30d1038d7df6930eba3101e872c"
+      },
+      "alternative": {
+        "reference": {
+          "fileTitle": "Flag_of_Abdulino_(Orenburg_oblast).png",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Abdulino_(Orenburg_oblast).png",
+          "mediaType": "image/png"
+        },
+        "source": {
+          "fileTitle": "Flag_of_Abdulino_(Orenburg_oblast).png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Flag_of_Abdulino_(Orenburg_oblast).png",
+          "originalSha256": "c37c2bd00149b41be15686d9bc1c078b96cb1ab9efa3d5dd205c6e57a5505e33",
+          "localSha256": "f2d3170623e2e3cd7fe3931687bc07a49e5cc8398420211c529fb6edf7c06064",
+          "transformations": [
+            "ImageGen reference",
+            "PNG",
+            "Potrace Bézier paths",
+            "SVGO multipass"
+          ]
+        },
+        "path": "assets/abdulino/alternative.svg",
+        "label": "Флаг городского поселения город Абдулино Абдулинского района"
       }
     },
     "buzuluk": {

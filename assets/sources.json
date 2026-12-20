@@ -1,0 +1,360 @@
+{
+  "checkedOn": "2026-12-20",
+  "referenceIndex": {
+    "url": "https://ru.wikipedia.org/wiki/Города_Оренбургской_области",
+    "revisionId": null
+  },
+  "flags": {
+    "abdulino": {
+      "city": "Абдулино",
+      "status": "svg",
+      "path": "assets/abdulino/index.svg",
+      "referenceMunicipality": "Флаг городского поселения город Абдулино Абдулинского района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Abdulino_(Orenburg_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Abdulino_(Orenburg_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Abdulino_(Orenburg_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Flag_of_Abdulino_(Orenburg_oblast).png",
+        "originalSha256": "c37c2bd00149b41be15686d9bc1c078b96cb1ab9efa3d5dd205c6e57a5505e33",
+        "localSha256": "f2d3170623e2e3cd7fe3931687bc07a49e5cc8398420211c529fb6edf7c06064",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Абдулино",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Абдулино&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4485284&preloadparams[]=Флаг+Абдулино&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/orenburg.htm"
+      ],
+      "files": {
+        "imagegen.png": "7daa7532a3b99259a08768a8b170712dbfd1c56bc47660618db4426e09ac6758",
+        "index.svg": "f2d3170623e2e3cd7fe3931687bc07a49e5cc8398420211c529fb6edf7c06064"
+      }
+    },
+    "buzuluk": {
+      "city": "Бузулук",
+      "status": "svg",
+      "path": "assets/buzuluk/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Бузулук",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Buzuluk_(Orenburg_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Buzuluk_(Orenburg_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Buzuluk_(Orenburg_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Flag_of_Buzuluk_(Orenburg_oblast).png",
+        "originalSha256": "e74dc5c8467c6492e65179f5aa529969b371388e608609ece71b04d0466f53ee",
+        "localSha256": "f327296132e0900c0e6cb4156f80d0d6f5958a378bbccd27f8f2bc82012a9e8e",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Бузулук",
+        "https://ru.wikipedia.org/wiki/Флаг_Бузулука?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/buzuluk1.htm"
+      ],
+      "files": {
+        "imagegen.png": "df66cb10d762cf91abaf11f19b2c50f71d0c9363094d5d2648b3410da4fdfdd9",
+        "index.svg": "f327296132e0900c0e6cb4156f80d0d6f5958a378bbccd27f8f2bc82012a9e8e"
+      }
+    },
+    "gay": {
+      "city": "Гай",
+      "status": "svg",
+      "path": "assets/gay/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования · Гай",
+      "note": "Флаг муниципального образования по данным Вексиллографии.",
+      "reference": {
+        "fileTitle": "gaiski.gif",
+        "pageUrl": "https://www.vexillographia.ru/russia/subjects/towns/gaiski.htm",
+        "mediaType": "image/gif"
+      },
+      "source": {
+        "fileTitle": "gaiski.gif",
+        "url": "https://www.vexillographia.ru/russia/subjects/towns/images/gaiski.gif",
+        "originalSha256": "dfb4affcbbf378b0fa978ca2a1b22c3911d94fb9ae029d583c89e5768d30cf32",
+        "localSha256": "7cddf4eee4902d9df93959ac811d44ffc05bf3d8ce3b966d7d35d671b50bfc93",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Гай_(город)",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/gaiski.htm"
+      ],
+      "files": {
+        "imagegen.png": "45b30f94ed4359f27c089ed42a179f9d786f4e29a26aa9043e366596d3c61e62",
+        "index.svg": "7cddf4eee4902d9df93959ac811d44ffc05bf3d8ce3b966d7d35d671b50bfc93"
+      }
+    },
+    "kuvandyk": {
+      "city": "Кувандык",
+      "status": "svg",
+      "path": "assets/kuvandyk/index.svg",
+      "referenceMunicipality": "Флаг Кувандыкского городского округа",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png",
+        "originalSha256": "8192a0246e54e232cad4e71a50cb454cf18f6935d193841e863938f11f5f0bc7",
+        "localSha256": "3dbc35fc4845aa0febd55c4aeac197afd185dfd4a0920eeebb37580c1bcb6a73",
+        "transformations": [
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Кувандык",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/kuvandyk.htm"
+      ],
+      "files": {
+        "index.svg": "3dbc35fc4845aa0febd55c4aeac197afd185dfd4a0920eeebb37580c1bcb6a73"
+      }
+    },
+    "mednogorsk": {
+      "city": "Медногорск",
+      "status": "svg",
+      "path": "assets/mednogorsk/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Медногорск",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Mednogorsk_(Orenburg_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mednogorsk_(Orenburg_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Mednogorsk_(Orenburg_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mednogorsk_(Orenburg_oblast).png",
+        "originalSha256": "e7c31d7aa22c4cec592e383eea19ce2856ebf7205cf0c6e3871553c2c3209d60",
+        "localSha256": "e8d1536bef37669c907747f125b9fdb905df25f5a326e3eb404f68a22bfbf9b1",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Медногорск",
+        "https://ru.wikipedia.org/wiki/Флаг_Медногорска?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/medngors.htm",
+        "https://www.gorodmednogorsk.ru/o-gorode/ofitsialnye-simvoly-goroda-mednogorska.html"
+      ],
+      "files": {
+        "imagegen.png": "717466056adf85ac1f92e0692a9fd374cead1ff71f06cc27d208df68eb366290",
+        "index.svg": "e8d1536bef37669c907747f125b9fdb905df25f5a326e3eb404f68a22bfbf9b1"
+      }
+    },
+    "novotroitsk": {
+      "city": "Новотроицк",
+      "status": "svg",
+      "path": "assets/novotroitsk/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Новотроицк",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Novotroitsk_(Orenburg_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Novotroitsk_(Orenburg_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Novotroitsk_(Orenburg_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Flag_of_Novotroitsk_(Orenburg_oblast).png",
+        "originalSha256": "aaf6bb6679210abe3838443fef9eaa9c41e9e480ba19c00507d88df7b602dae3",
+        "localSha256": "5f8cb75d2eeb99d2a5a8a308ae70c1c08f90a7dad41d081dd4295b8fd3655ea5",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Новотроицк",
+        "https://ru.wikipedia.org/wiki/Флаг_Новотроицка?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/novotroi.htm"
+      ],
+      "files": {
+        "imagegen.png": "dff32d960deacdbfb4c751314f944c1345e389783c58ef3f84283ccf15f3a2e2",
+        "index.svg": "5f8cb75d2eeb99d2a5a8a308ae70c1c08f90a7dad41d081dd4295b8fd3655ea5"
+      }
+    },
+    "orenburg": {
+      "city": "Оренбург",
+      "status": "svg",
+      "path": "assets/orenburg/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования «город Оренбург»",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Orenburg.svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Orenburg.svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Orenburg.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Flag_of_Orenburg.svg",
+        "originalSha256": "20dec8c63c31dcb29cef0035eb3fcd148fcab1bbc7ea61ab6410a2b19558797d",
+        "localSha256": "c68ce46ae4da6c1309cdb99befb54edf1e66610622db299f6a401fdbc2c90c4b",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Оренбург",
+        "https://ru.wikipedia.org/wiki/Флаг_Оренбурга",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/orenbur3.htm"
+      ],
+      "files": {
+        "index.svg": "c68ce46ae4da6c1309cdb99befb54edf1e66610622db299f6a401fdbc2c90c4b"
+      }
+    },
+    "orsk": {
+      "city": "Орск",
+      "status": "svg",
+      "path": "assets/orsk/index.svg",
+      "referenceMunicipality": "Флаг · Орск",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Orsk,_Orenburg_region.svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Orsk,_Orenburg_region.svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Orsk,_Orenburg_region.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Flag_of_Orsk,_Orenburg_region.svg",
+        "originalSha256": "d4ffd27e2075b576d1ba848299536faf36c8e9d9461869937094576a6b3de4cc",
+        "localSha256": "59c66940cd220a558cea21718ca34f8bfbab20dc66a8c4934d90a23e6177b2e7",
+        "transformations": [
+          "Wikimedia SVG",
+          "Remove embedded bitmap and restore white background",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Орск",
+        "https://ru.wikipedia.org/wiki/Флаг_Орска?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/orsk.htm"
+      ],
+      "files": {
+        "index.svg": "59c66940cd220a558cea21718ca34f8bfbab20dc66a8c4934d90a23e6177b2e7"
+      }
+    },
+    "sol-iletsk": {
+      "city": "Соль-Илецк",
+      "status": "svg",
+      "path": "assets/sol-iletsk/index.svg",
+      "referenceMunicipality": "Флаг Соль-Илецкого городского округа",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Sol-Iletsky_district.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sol-Iletsky_district.png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Sol-Iletsky_district.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Flag_of_Sol-Iletsky_district.png",
+        "originalSha256": "21c394ab6d019a11cde0267a2142e8393fa45f88540b52015b34cb7082b5accd",
+        "localSha256": "3acb2857936b02ca7eac6424a6690d866d16475a67383590092cac5f40442149",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Соль-Илецк",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Соль-Илецка&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4487896&preloadparams[]=Флаг+Соль-Илецка&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/solileck.htm",
+        "http://www.soliletsk.ru/oficzialnaya-simvolika.html"
+      ],
+      "files": {
+        "imagegen.png": "dc2435faa72dc74d41038c91fb2a606ecfb34268bf4a4df0436503988b4632e5",
+        "index.svg": "3acb2857936b02ca7eac6424a6690d866d16475a67383590092cac5f40442149"
+      }
+    },
+    "sorochinsk": {
+      "city": "Сорочинск",
+      "status": "svg",
+      "path": "assets/sorochinsk/index.svg",
+      "referenceMunicipality": "Флаг Сорочинского городского округа",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Sorochinsk_(Orenburg_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sorochinsk_(Orenburg_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Sorochinsk_(Orenburg_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Flag_of_Sorochinsk_(Orenburg_oblast).png",
+        "originalSha256": "e4abc316d782f7a2209e35cd43eff345ffc4dd4403d92cf0751a4431e2563fc4",
+        "localSha256": "2baf2736bc1f8f80e1ca665eca38536ff7f9d3a46b40807e6f7ca0210656e8f2",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Сорочинск",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Сорочинска&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4487902&preloadparams[]=Флаг+Сорочинска&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Оренбургской_области",
+        "https://www.vexillographia.ru/russia/subjects/orenburg.htm"
+      ],
+      "files": {
+        "imagegen.png": "563d63186cdf1a6d818a60c62d145700813b6995b8e868d66da78c9c43941c6d",
+        "index.svg": "2baf2736bc1f8f80e1ca665eca38536ff7f9d3a46b40807e6f7ca0210656e8f2"
+      }
+    }
+  },
+  "excluded": {
+    "buguruslan": {
+      "city": "Бугуруслан",
+      "reason": "Не удалось подтвердить отдельный флаг города по проверенным источникам.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Бугуруслан",
+        "https://www.vexillographia.ru/russia/subjects/towns/bugurus.htm"
+      ]
+    },
+    "yasny": {
+      "city": "Ясный",
+      "reason": "Не удалось подтвердить отдельный флаг города по проверенным источникам.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Ясный",
+        "https://www.vexillographia.ru/russia/subjects/orenburg.htm"
+      ]
+    }
+  }
+}

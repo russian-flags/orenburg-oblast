@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/abdulino.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг Абдулинского городского округа", options);
+  return createFlagImage(src, "Флаг Абдулинского городского округа", options);
 }
 
 export default createImage;

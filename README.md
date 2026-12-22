@@ -6,15 +6,15 @@ ESM-коллекция SVG-флагов городов Оренбургской 
 
 [Список городов Оренбургской области](https://ru.wikipedia.org/wiki/Города_Оренбургской_области) содержит 12 записей. В пакет включено флагов — 10. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Файлы находятся в `assets/<slug>/index.svg`; при сборке их копии попадают в `dist/flags/<slug>.svg`.
 
 ## Состав коллекции
 
-Данные о муниципальном образовании и ссылки на исходные изображения приведены для каждого флага. Не включены города Бугуруслан, Ясный.
+Не включены города Бугуруслан, Ясный.
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 Для следующих городов показаны флаги муниципальных образований — Абдулино. Прежние варианты доступны в файлах `assets/<slug>/alternative.svg`. Они не входят в API пакета.
 
@@ -22,16 +22,16 @@ ESM-коллекция SVG-флагов городов Оренбургской 
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Абдулино | <img src="./assets/abdulino/index.svg" width="120" alt="Абдулино"> | `abdulino` |
-| Бузулук | <img src="./assets/buzuluk/index.svg" width="120" alt="Бузулук"> | `buzuluk` |
-| Гай | <img src="./assets/gay/index.svg" width="120" alt="Гай"> | `gay` |
-| Кувандык | <img src="./assets/kuvandyk/index.svg" width="120" alt="Кувандык"> | `kuvandyk` |
-| Медногорск | <img src="./assets/mednogorsk/index.svg" width="120" alt="Медногорск"> | `mednogorsk` |
-| Новотроицк | <img src="./assets/novotroitsk/index.svg" width="120" alt="Новотроицк"> | `novotroitsk` |
-| Оренбург | <img src="./assets/orenburg/index.svg" width="120" alt="Оренбург"> | `orenburg` |
-| Орск | <img src="./assets/orsk/index.svg" width="120" alt="Орск"> | `orsk` |
-| Соль-Илецк | <img src="./assets/sol-iletsk/index.svg" width="120" alt="Соль-Илецк"> | `sol-iletsk` |
-| Сорочинск | <img src="./assets/sorochinsk/index.svg" width="120" alt="Сорочинск"> | `sorochinsk` |
+| [Абдулино](<https://commons.wikimedia.org/wiki/File:Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png>) | <img src="./assets/abdulino/index.svg" width="120" alt="Абдулино"> | `abdulino` |
+| [Бузулук](<https://commons.wikimedia.org/wiki/File:Flag_of_Buzuluk_(Orenburg_oblast).png>) | <img src="./assets/buzuluk/index.svg" width="120" alt="Бузулук"> | `buzuluk` |
+| [Гай](<https://www.vexillographia.ru/russia/subjects/towns/gaiski.htm>) | <img src="./assets/gay/index.svg" width="120" alt="Гай"> | `gay` |
+| [Кувандык](<https://commons.wikimedia.org/wiki/File:Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png>) | <img src="./assets/kuvandyk/index.svg" width="120" alt="Кувандык"> | `kuvandyk` |
+| [Медногорск](<https://commons.wikimedia.org/wiki/File:Flag_of_Mednogorsk_(Orenburg_oblast).png>) | <img src="./assets/mednogorsk/index.svg" width="120" alt="Медногорск"> | `mednogorsk` |
+| [Новотроицк](<https://commons.wikimedia.org/wiki/File:Flag_of_Novotroitsk_(Orenburg_oblast).png>) | <img src="./assets/novotroitsk/index.svg" width="120" alt="Новотроицк"> | `novotroitsk` |
+| [Оренбург](<https://commons.wikimedia.org/wiki/File:Flag_of_Orenburg.svg>) | <img src="./assets/orenburg/index.svg" width="120" alt="Оренбург"> | `orenburg` |
+| [Орск](<https://commons.wikimedia.org/wiki/File:Flag_of_Orsk,_Orenburg_region.svg>) | <img src="./assets/orsk/index.svg" width="120" alt="Орск"> | `orsk` |
+| [Соль-Илецк](<https://commons.wikimedia.org/wiki/File:Flag_of_Sol-Iletsky_district.png>) | <img src="./assets/sol-iletsk/index.svg" width="120" alt="Соль-Илецк"> | `sol-iletsk` |
+| [Сорочинск](<https://commons.wikimedia.org/wiki/File:Flag_of_Sorochinsk_(Orenburg_oblast).png>) | <img src="./assets/sorochinsk/index.svg" width="120" alt="Сорочинск"> | `sorochinsk` |
 
 ## Возможности
 
@@ -66,6 +66,7 @@ console.log(settlements[0]);
 //   "code": "ABDULINO",
 //   "nameRu": "Абдулино",
 //   "nameEn": "Abdulino",
+//   "flagAlt": "Флаг Абдулинского городского округа",
 //   "aliases": []
 // }
 
@@ -159,7 +160,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |

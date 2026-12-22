@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/orsk.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг · Орск", options);
+  return createFlagImage(src, "Флаг · Орск", options);
 }
 
 export default createImage;

@@ -6,15 +6,15 @@ Native ESM collection of SVG city flags and city metadata for Orenburg Oblast, R
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Оренбургской_области) contains 12 cities. The package includes 10 flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. Reconstructions may differ in detail.
 
 Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flags/<slug>.svg`.
 
 ## Coverage
 
-See the source file for municipal attribution and original image links. No flag is bundled for Buguruslan, Yasny.
+No flag is bundled for Buguruslan, Yasny.
 
-Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
+The city names in the preview link to the flag sources. The default image descriptions (`flagAlt`) are in [`src/settlements.ts`](./src/settlements.ts).
 
 Municipal flags are shown for Abdulino. Earlier designs are preserved in `assets/<slug>/alternative.svg` and are excluded from the package API.
 
@@ -22,16 +22,16 @@ Municipal flags are shown for Abdulino. Earlier designs are preserved in `assets
 
 | City | Flag | slug |
 | --- | --- | --- |
-| Abdulino | <img src="./assets/abdulino/index.svg" width="120" alt="Abdulino"> | `abdulino` |
-| Buzuluk | <img src="./assets/buzuluk/index.svg" width="120" alt="Buzuluk"> | `buzuluk` |
-| Gay | <img src="./assets/gay/index.svg" width="120" alt="Gay"> | `gay` |
-| Kuvandyk | <img src="./assets/kuvandyk/index.svg" width="120" alt="Kuvandyk"> | `kuvandyk` |
-| Mednogorsk | <img src="./assets/mednogorsk/index.svg" width="120" alt="Mednogorsk"> | `mednogorsk` |
-| Novotroitsk | <img src="./assets/novotroitsk/index.svg" width="120" alt="Novotroitsk"> | `novotroitsk` |
-| Orenburg | <img src="./assets/orenburg/index.svg" width="120" alt="Orenburg"> | `orenburg` |
-| Orsk | <img src="./assets/orsk/index.svg" width="120" alt="Orsk"> | `orsk` |
-| Sol-Iletsk | <img src="./assets/sol-iletsk/index.svg" width="120" alt="Sol-Iletsk"> | `sol-iletsk` |
-| Sorochinsk | <img src="./assets/sorochinsk/index.svg" width="120" alt="Sorochinsk"> | `sorochinsk` |
+| [Abdulino](<https://commons.wikimedia.org/wiki/File:Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png>) | <img src="./assets/abdulino/index.svg" width="120" alt="Abdulino"> | `abdulino` |
+| [Buzuluk](<https://commons.wikimedia.org/wiki/File:Flag_of_Buzuluk_(Orenburg_oblast).png>) | <img src="./assets/buzuluk/index.svg" width="120" alt="Buzuluk"> | `buzuluk` |
+| [Gay](<https://www.vexillographia.ru/russia/subjects/towns/gaiski.htm>) | <img src="./assets/gay/index.svg" width="120" alt="Gay"> | `gay` |
+| [Kuvandyk](<https://commons.wikimedia.org/wiki/File:Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png>) | <img src="./assets/kuvandyk/index.svg" width="120" alt="Kuvandyk"> | `kuvandyk` |
+| [Mednogorsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Mednogorsk_(Orenburg_oblast).png>) | <img src="./assets/mednogorsk/index.svg" width="120" alt="Mednogorsk"> | `mednogorsk` |
+| [Novotroitsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Novotroitsk_(Orenburg_oblast).png>) | <img src="./assets/novotroitsk/index.svg" width="120" alt="Novotroitsk"> | `novotroitsk` |
+| [Orenburg](<https://commons.wikimedia.org/wiki/File:Flag_of_Orenburg.svg>) | <img src="./assets/orenburg/index.svg" width="120" alt="Orenburg"> | `orenburg` |
+| [Orsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Orsk,_Orenburg_region.svg>) | <img src="./assets/orsk/index.svg" width="120" alt="Orsk"> | `orsk` |
+| [Sol-Iletsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Sol-Iletsky_district.png>) | <img src="./assets/sol-iletsk/index.svg" width="120" alt="Sol-Iletsk"> | `sol-iletsk` |
+| [Sorochinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Sorochinsk_(Orenburg_oblast).png>) | <img src="./assets/sorochinsk/index.svg" width="120" alt="Sorochinsk"> | `sorochinsk` |
 
 ## Features
 
@@ -66,6 +66,7 @@ console.log(settlements[0]);
 //   "code": "ABDULINO",
 //   "nameRu": "Абдулино",
 //   "nameEn": "Abdulino",
+//   "flagAlt": "Флаг Абдулинского городского округа",
 //   "aliases": []
 // }
 
@@ -159,7 +160,7 @@ Unknown values are ignored and do not throw.
 
 | Export | Description |
 | --- | --- |
-| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Array of all available slugs. |
 | `normalizeSettlementInput(input)` | Normalizes user input before lookup. |
 | `resolveSettlementSlug(input)` | Returns a slug by slug, code, name, or alias. |

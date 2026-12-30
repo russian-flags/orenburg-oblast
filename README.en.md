@@ -22,16 +22,16 @@ Municipal flags are shown for Abdulino. Earlier designs are preserved in `assets
 
 | City | Flag | Size | slug |
 | --- | --- | ---: | --- |
-| [Abdulino](<https://commons.wikimedia.org/wiki/File:Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png>) | <img src="./assets/abdulino/index.svg" width="120" alt="Abdulino"> | 19.17 KB | `abdulino` |
-| [Buzuluk](<https://commons.wikimedia.org/wiki/File:Flag_of_Buzuluk_(Orenburg_oblast).png>) | <img src="./assets/buzuluk/index.svg" width="120" alt="Buzuluk"> | 2.68 KB | `buzuluk` |
-| [Gay](<https://www.vexillographia.ru/russia/subjects/towns/gaiski.htm>) | <img src="./assets/gay/index.svg" width="120" alt="Gay"> | 645 bytes | `gay` |
-| [Kuvandyk](<https://commons.wikimedia.org/wiki/File:Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png>) | <img src="./assets/kuvandyk/index.svg" width="120" alt="Kuvandyk"> | 29.59 KB | `kuvandyk` |
-| [Mednogorsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Mednogorsk_(Orenburg_oblast).png>) | <img src="./assets/mednogorsk/index.svg" width="120" alt="Mednogorsk"> | 9.86 KB | `mednogorsk` |
-| [Novotroitsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Novotroitsk_(Orenburg_oblast).png>) | <img src="./assets/novotroitsk/index.svg" width="120" alt="Novotroitsk"> | 752 bytes | `novotroitsk` |
-| [Orenburg](<https://commons.wikimedia.org/wiki/File:Flag_of_Orenburg.svg>) | <img src="./assets/orenburg/index.svg" width="120" alt="Orenburg"> | 62.50 KB | `orenburg` |
-| [Orsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Orsk,_Orenburg_region.svg>) | <img src="./assets/orsk/index.svg" width="120" alt="Orsk"> | 16.28 KB | `orsk` |
-| [Sol-Iletsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Sol-Iletsky_district.png>) | <img src="./assets/sol-iletsk/index.svg" width="120" alt="Sol-Iletsk"> | 30.50 KB | `sol-iletsk` |
-| [Sorochinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Sorochinsk_(Orenburg_oblast).png>) | <img src="./assets/sorochinsk/index.svg" width="120" alt="Sorochinsk"> | 10.38 KB | `sorochinsk` |
+| [Abdulino](<https://commons.wikimedia.org/wiki/File:Flag_of_Abdulinsky_rayon_(Orenburg_oblast).png>) | <img src="./assets/abdulino/index.svg" width="120" alt="Abdulino"> | 4.54 KB | `abdulino` |
+| [Buzuluk](<https://commons.wikimedia.org/wiki/File:Flag_of_Buzuluk_(Orenburg_oblast).png>) | <img src="./assets/buzuluk/index.svg" width="120" alt="Buzuluk"> | 1.29 KB | `buzuluk` |
+| [Gay](<https://www.vexillographia.ru/russia/subjects/towns/gaiski.htm>) | <img src="./assets/gay/index.svg" width="120" alt="Gay"> | 557 bytes | `gay` |
+| [Kuvandyk](<https://commons.wikimedia.org/wiki/File:Flag_of_Kuvandyksky_rayon_(Orenburg_oblast).png>) | <img src="./assets/kuvandyk/index.svg" width="120" alt="Kuvandyk"> | 3.79 KB | `kuvandyk` |
+| [Mednogorsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Mednogorsk_(Orenburg_oblast).png>) | <img src="./assets/mednogorsk/index.svg" width="120" alt="Mednogorsk"> | 1.66 KB | `mednogorsk` |
+| [Novotroitsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Novotroitsk_(Orenburg_oblast).png>) | <img src="./assets/novotroitsk/index.svg" width="120" alt="Novotroitsk"> | 726 bytes | `novotroitsk` |
+| [Orenburg](<https://commons.wikimedia.org/wiki/File:Flag_of_Orenburg.svg>) | <img src="./assets/orenburg/index.svg" width="120" alt="Orenburg"> | 23.70 KB | `orenburg` |
+| [Orsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Orsk,_Orenburg_region.svg>) | <img src="./assets/orsk/index.svg" width="120" alt="Orsk"> | 1.94 KB | `orsk` |
+| [Sol-Iletsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Sol-Iletsky_district.png>) | <img src="./assets/sol-iletsk/index.svg" width="120" alt="Sol-Iletsk"> | 8.58 KB | `sol-iletsk` |
+| [Sorochinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Sorochinsk_(Orenburg_oblast).png>) | <img src="./assets/sorochinsk/index.svg" width="120" alt="Sorochinsk"> | 4.19 KB | `sorochinsk` |
 
 ## Features
 
